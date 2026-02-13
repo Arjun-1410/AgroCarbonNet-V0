@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+@media print {
+
+    nav,
+    button,
+    select,
+    input {
+        display: none !important;
+    }
+
+    /* Show only the content */
+    body {
+        background: white;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+}
